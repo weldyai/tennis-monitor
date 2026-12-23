@@ -160,7 +160,7 @@
     "TOURNOI TTC 10-14 ANS|25-04-2026|TTC",
     "TOURNOI RTCMA GRADE 1,2 et 3|06-06-2026|RTCMA"
   ],
-  "updated_at": "2026-12-23T19:31:47.315491+00:00",
+  "updated_at": "2026-12-23T19:50:34.575822+00:00",
   "id_map": {
     "e3e859ea": "TOURNOI DOUBLE STCO GRADE 3|26-06-2026|STCO",
     "39eb62cf": "TOURNOI STCO GRADE 3|26-06-2026|STCO",
@@ -1175,9 +1175,19 @@
       "last_inscriptions": "  • 11 ANS : 11 ans Garçons : 10 équipes inscrites (champ limité à 16 Équipes)\n  • -12 ANS FILLES : 10 équipes inscrites (champ limité à 12 Équipes)\n  • 12 ANS : 12 ans Garçons : 5 équipes inscrites (champ limité à 16 Équipes)\n  • -14 ANS : 13-14 ans Garçons : 16 équipes inscrites (champ limité à 16 Équipes)\n  • -14 ANS : 13-14 ans Filles : 11 équipes inscrites (champ limité à 12 Équipes)",
       "convocation_notified": false,
       "players_notified": []
+    },
+    "TOURNOI ATC GRADE 4|09-01-2027|ATC": {
+      "nom": "TOURNOI ATC GRADE 4",
+      "ville": "AGADIR",
+      "club": "ATC",
+      "debut": "09-01-2027",
+      "fin": "18-01-2027",
+      "inscription_avant": "23-12-2026",
+      "last_inscriptions": "",
+      "convocation_notified": false
     }
   },
-  "telegram_offset": 478509681,
+  "telegram_offset": 478509685,
   "count_history": [
     25,
     25,
